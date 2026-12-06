@@ -66,6 +66,8 @@
   },
   "mcpName": "io.github.nirholas/robinhood-chain-mcp",
   "overrides": {
+    "cross-spawn@^7": "^7.1.1",
+    "ws@^8": "^8.23.0",
     "hono@>=4.12.4 <4.13.11": "^4.13.11",
     "hono@<4.13.7": "^4.13.11",
     "hono@<4.13.5": "^4.13.11",
