@@ -2,6 +2,8 @@
 /**
  * robinhood-toolkit · Beacon tests, run on Hardhat's in-process simulated
  * network. No RPC, no key and no signing against a real chain is involved.
+ * Author: nirholas · https://github.com/nirholas/robinhood-toolkit
+ * License: All Rights Reserved (c) 2026 nirholas
  */
 import { expect } from "chai";
 import { network } from "hardhat";

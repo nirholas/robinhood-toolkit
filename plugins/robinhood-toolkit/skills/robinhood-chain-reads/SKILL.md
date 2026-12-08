@@ -1,4 +1,7 @@
 ---
+# robinhood-toolkit · robinhood-chain-reads skill
+# Author: nirholas · https://github.com/nirholas/robinhood-toolkit
+# License: All Rights Reserved (c) 2026 nirholas
 name: robinhood-chain-reads
 description: Read Robinhood Chain (mainnet 4663, testnet 46630) through the read-only robinhood-chain MCP server: network status, balances, token metadata, transactions, DEX pairs, view calls, and an anti-scam token address check. Use before acting on any token address or ticker.
 ---

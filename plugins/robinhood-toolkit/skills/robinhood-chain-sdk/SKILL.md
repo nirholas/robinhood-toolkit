@@ -1,4 +1,7 @@
 ---
+# robinhood-toolkit · robinhood-chain-sdk skill
+# Author: nirholas · https://github.com/nirholas/robinhood-toolkit
+# License: All Rights Reserved (c) 2026 nirholas
 name: robinhood-chain-sdk
 description: Build on Robinhood Chain with the robinhood-chain npm SDK (viem chain definitions, verified token constants, decimals-safe formatting, address verification, portfolio reads, log scanning) and the toolkit's 64 build prompts. Use when writing code that reads Robinhood Chain.
 ---

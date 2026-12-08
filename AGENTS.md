@@ -1,3 +1,9 @@
+<!--
+  robinhood-toolkit · notes for AI coding agents
+  Author: nirholas · https://github.com/nirholas/robinhood-toolkit
+  License: All Rights Reserved (c) 2026 nirholas
+-->
+
 # AGENTS.md
 
 Operating notes for AI coding agents (Claude Code, Codex, Cursor, Copilot and others) working in this repository. Everything here is derived from the files actually in the tree, so trust it over guesses, and update it when the facts change.

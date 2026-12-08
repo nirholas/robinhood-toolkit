@@ -1,3 +1,9 @@
+<!--
+  robinhood-toolkit · code of conduct
+  Author: nirholas · https://github.com/nirholas/robinhood-toolkit
+  License: All Rights Reserved (c) 2026 nirholas
+-->
+
 # Code of Conduct
 
 This project follows the [Contributor Covenant, version 2.1](https://www.contributor-covenant.org/version/2/1/code_of_conduct/).
