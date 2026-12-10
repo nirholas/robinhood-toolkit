@@ -20,6 +20,15 @@ export declare const MULTICALL3_ADDRESS: '0xcA11bde05977b3631167028862bE2a173976
 export declare const ROBINHOOD_MAINNET_ID: 4663
 export declare const ROBINHOOD_TESTNET_ID: 46630
 
+/**
+ * Sequencer feed endpoints (Arbitrum broadcast protocol, not JSON-RPC). Also
+ * carried on each chain as `custom.sequencerFeed`; never a viem webSocket default.
+ */
+export declare const SEQUENCER_FEED_URLS: {
+  readonly mainnet: 'wss://feed.mainnet.chain.robinhood.com'
+  readonly testnet: 'wss://feed.testnet.chain.robinhood.com'
+}
+
 /** Robinhood Chain mainnet (4663), with contracts.multicall3 declared. */
 export declare const robinhoodChain: Chain
 

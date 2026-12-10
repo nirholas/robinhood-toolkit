@@ -239,7 +239,9 @@ export function monitorLiveness(onStatus, options = {}) {
       feedState = Impl ? 'disconnected' : 'disabled'
       return
     }
-    const url = feedUrl ?? chain.rpcUrls?.default?.webSocket?.[0]
+    // The feed lives on custom.sequencerFeed, not rpcUrls.default.webSocket: it is
+    // a broadcast stream, not a JSON-RPC endpoint (see SEQUENCER_FEED_URLS).
+    const url = feedUrl ?? chain.custom?.sequencerFeed
     if (!url) {
       feedState = 'disabled'
       return
