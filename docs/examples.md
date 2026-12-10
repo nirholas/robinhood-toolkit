@@ -6,9 +6,9 @@
 -->
 # robinhood-toolkit examples
 
-Build on Robinhood Chain and Robinhood Crypto. Tools, runnable examples, and 64 build prompts.
+Copy-paste snippets for robinhood-toolkit. The programs under [`examples/`](https://github.com/nirholas/robinhood-toolkit/tree/main/examples) are read-only runnable packages.
 
-## Example 1
+## Clone and install
 
 ```sh
 git clone https://github.com/nirholas/robinhood-toolkit
@@ -16,14 +16,14 @@ cd robinhood-toolkit
 npm install
 ```
 
-## Example 2
+## Confirm the chain ID with Foundry
 
 ```sh
 cast chain-id --rpc-url https://rpc.mainnet.chain.robinhood.com
 # 4663
 ```
 
-## Example 3
+## Confirm the chain ID with curl
 
 ```sh
 curl -s https://rpc.mainnet.chain.robinhood.com \
@@ -32,7 +32,7 @@ curl -s https://rpc.mainnet.chain.robinhood.com \
 # {"jsonrpc":"2.0","id":1,"result":"0x1237"}
 ```
 
-## Example 4
+## Connect the read-only chain MCP server to Claude Code
 
 ```sh
 claude mcp add robinhood-chain -- npx -y robinhood-chain-mcp

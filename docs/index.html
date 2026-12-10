@@ -1,11 +1,23 @@
 <!doctype html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>robinhood-toolkit documentation</title>
-<meta name="description" content="Build on Robinhood Chain and Robinhood Crypto. Tools, runnable examples, and 64 build prompts.">
-<meta property="og:title" content="robinhood-toolkit documentation">
-<meta property="og:description" content="Build on Robinhood Chain and Robinhood Crypto. Tools, runnable examples, and 64 build prompts.">
+<title>robinhood-toolkit: Robinhood Chain SDK, MCP servers and build prompts</title>
+<meta name="description" content="A monorepo for building on Robinhood Chain and the Robinhood Crypto API: a viem chain SDK, a read-only MCP server, a signed Crypto API client, runnable examples and 64 build prompts.">
+<link rel="canonical" href="https://nirholas.github.io/robinhood-toolkit/">
+<meta property="og:site_name" content="robinhood-toolkit">
+<meta property="og:title" content="robinhood-toolkit: Robinhood Chain SDK, MCP servers and build prompts">
+<meta property="og:description" content="A monorepo for building on Robinhood Chain and the Robinhood Crypto API: a viem chain SDK, a read-only MCP server, a signed Crypto API client, runnable examples and 64 build prompts.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://nirholas.github.io/robinhood-toolkit/">
+<meta property="og:image" content="https://nirholas.github.io/robinhood-toolkit/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="robinhood-toolkit: build on Robinhood Chain and Robinhood Crypto">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="robinhood-toolkit: Robinhood Chain SDK, MCP servers and build prompts">
+<meta name="twitter:description" content="A monorepo for building on Robinhood Chain and the Robinhood Crypto API: a viem chain SDK, a read-only MCP server, a signed Crypto API client, runnable examples and 64 build prompts.">
+<meta name="twitter:image" content="https://nirholas.github.io/robinhood-toolkit/og.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"robinhood-toolkit","description":"A monorepo for building on Robinhood Chain and the Robinhood Crypto API: a viem chain SDK, a read-only MCP server, a signed Crypto API client, runnable examples and 64 build prompts.","url":"https://nirholas.github.io/robinhood-toolkit/","codeRepository":"https://github.com/nirholas/robinhood-toolkit","programmingLanguage":["JavaScript","Solidity"],"runtimePlatform":"Node.js ^22.20.0 || >=24.5.0","author":{"@type":"Person","name":"nirholas","url":"https://github.com/nirholas"},"license":"https://github.com/nirholas/robinhood-toolkit/blob/main/LICENSE"}</script>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='13' font-size='13'>&#128230;</text></svg>">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -62,7 +74,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut
   <a class="brand" href="./index.html">robinhood-toolkit <span>docs</span></a>
   <nav class="top">
     <a href="#start">Get started</a><a href="#examples">Examples</a>
-    <a href="./getting-started.md">Guide</a>
+    <a href="./getting-started.html">Guide</a>
     <a href="https://github.com/nirholas/robinhood-toolkit">GitHub</a>
   </nav>
 </div></header>
@@ -70,7 +82,7 @@ footer.site{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut
 <section class="hero" style="border:0">
   <span class="eyebrow">nirholas / robinhood-toolkit</span>
   <h1>robinhood-toolkit</h1>
-  <p class="lede">Build on Robinhood Chain and Robinhood Crypto. Tools, runnable examples, and 64 build prompts.</p>
+  <p class="lede">robinhood-toolkit is a monorepo for building on Robinhood Chain and the Robinhood Crypto Trading API: a viem chain SDK, a read-only MCP server, an Ed25519-signed Crypto API client, runnable examples and 64 build prompts.</p>
   <div class="badges"><span class="badge">v0.1.0</span><span class="badge">UNLICENSED</span></div>
   <div class="cta">
     <a class="btn" href="#start">Get started</a>
@@ -79,14 +91,17 @@ footer.site{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mut
   <div class="install"><code>npm install</code><button class="copy" type="button">Copy</button></div>
 </section>
 
-<section id="features"><h2 class="sec">What it does</h2><p class="sub">Capabilities documented in this repository.</p><div class="grid"><div class="card"><h3>Why this exists</h3><p>See the <a href="https://github.com/nirholas/robinhood-toolkit#readme">full documentation</a> for details.</p></div><div class="card"><h3>Network parameters</h3><p>See the <a href="https://github.com/nirholas/robinhood-toolkit#readme">full documentation</a> for details.</p></div><div class="card"><h3>Packages</h3><p>See the <a href="https://github.com/nirholas/robinhood-toolkit#readme">full documentation</a> for details.</p></div><div class="card"><h3>Build prompts</h3><p>See the <a href="https://github.com/nirholas/robinhood-toolkit#readme">full documentation</a> for details.</p></div><div class="card"><h3>Deploy</h3><p>See the <a href="https://github.com/nirholas/robinhood-toolkit#readme">full documentation</a> for details.</p></div><div class="card"><h3>Things worth knowing before you build</h3><p>See the <a href="https://github.com/nirholas/robinhood-toolkit#readme">full documentation</a> for details.</p></div></div></section>
+<section id="features"><h2 class="sec">What it does</h2><p class="sub">Eleven packages, linked by npm workspaces.</p><div class="grid"><div class="card"><h3>Chain SDK</h3><p><code>robinhood-chain</code>: viem chain definitions with Multicall3, verified token constants, decimals-safe formatting and address verification against ticker collisions.</p></div><div class="card"><h3>Read-only chain MCP server</h3><p><code>robinhood-chain-mcp</code>: 8 tools for network status, balances, token metadata, transactions, DEX pairs and token address verification. It never holds a key or signs.</p></div><div class="card"><h3>Robinhood Crypto client and MCP</h3><p><code>rh-crypto</code> signs requests with Ed25519. <code>rh-crypto-mcp</code> adds 8 tools behind a server-side policy guard, and orders need an explicit <code>confirmed: true</code>.</p></div><div class="card"><h3>Runnable examples</h3><p>Nine example directories that read the live chain. The first six never touch a key or send a transaction.</p></div><div class="card"><h3>64 build prompts</h3><p>Nine tracks from chain setup to deploy and safety. Each states its goal, verified facts, steps, deliverable and verification.</p></div><div class="card"><h3>Risk and bridge helpers</h3><p>Trust-assumption model, liveness monitor, and a bridged-token registry that carries the 7-day challenge period as a required field.</p></div></div></section>
 
 <section id="start">
   <h2 class="sec">Get started</h2>
-  <p class="sub">Install it, then run your first command.</p>
-  <pre><code>npm install</code></pre>
-  <table><thead><tr><th>Command</th><th>Runs</th></tr></thead><tbody><tr><td><code>npm run test</code></td><td><code>npm run check:headers &amp;&amp; npm run test:packages</code></td></tr></tbody></table>
-  <p><a href="./getting-started.md">Read the full getting started guide</a></p>
+  <p class="sub">Requires Node.js <code>^22.20.0 || &gt;=24.5.0</code>. The first example is read-only.</p>
+  <pre><code>git clone https://github.com/nirholas/robinhood-toolkit
+cd robinhood-toolkit
+npm install
+cd examples/01-hello-chain &amp;&amp; node index.mjs</code></pre>
+  <table><thead><tr><th>Command</th><th>Runs</th></tr></thead><tbody><tr><td><code>npm test</code></td><td><code>npm run check:headers &amp;&amp; npm run test:packages</code></td></tr></tbody></table>
+  <p><a href="./getting-started.html">Read the full getting started guide</a></p>
 </section>
 
 <section id="examples">
@@ -99,15 +114,16 @@ npm install</code></pre><pre><code>cast chain-id --rpc-url https://rpc.mainnet.c
   -H &#x27;content-type: application/json&#x27; \
   -d &#x27;{&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;method&quot;:&quot;eth_chainId&quot;,&quot;params&quot;:[]}&#x27;
 # {&quot;jsonrpc&quot;:&quot;2.0&quot;,&quot;id&quot;:1,&quot;result&quot;:&quot;0x1237&quot;}</code></pre>
-  <p><a href="./examples.md">More examples</a></p>
+  <pre><code>claude mcp add robinhood-chain -- npx -y robinhood-chain-mcp</code></pre>
+  <p><a href="./examples.html">More examples</a></p>
 </section>
 
 <section id="more">
   <h2 class="sec">Reference</h2>
   <div class="grid">
     <a class="card" href="https://github.com/nirholas/robinhood-toolkit#readme"><h3>Full README</h3><p>Complete reference documentation.</p></a>
-    <a class="card" href="./getting-started.md"><h3>Getting started</h3><p>Install, configure, and run.</p></a>
-    <a class="card" href="./examples.md"><h3>Examples</h3><p>Copy-paste snippets that work.</p></a>
+    <a class="card" href="./getting-started.html"><h3>Getting started</h3><p>Install, configure, and run.</p></a>
+    <a class="card" href="./examples.html"><h3>Examples</h3><p>Copy-paste snippets that work.</p></a>
     <a class="card" href="https://github.com/nirholas/robinhood-toolkit/issues"><h3>Issues</h3><p>Report a bug or request a feature.</p></a>
   </div>
 </section>

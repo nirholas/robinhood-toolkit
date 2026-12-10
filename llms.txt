@@ -1,6 +1,6 @@
 # robinhood-toolkit
 
-> Build on Robinhood Chain and Robinhood Crypto: verified network constants, a chain SDK, a read-only MCP server, runnable examples, and 64 build prompts.
+> Build on Robinhood Chain and Robinhood Crypto: a viem chain SDK, a read-only chain MCP server, an Ed25519-signed Robinhood Crypto client with a policy-guarded MCP server, runnable examples, and 64 build prompts.
 
 robinhood-toolkit is an open-source repository by nirholas, part of the three.ws ecosystem.
 
@@ -14,6 +14,7 @@ robinhood-toolkit is an open-source repository by nirholas, part of the three.ws
 - [Build prompts](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/README.md#build-prompts)
 - [Deploy](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/README.md#deploy)
 - [Things worth knowing before you build](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/README.md#things-worth-knowing-before-you-build)
+- [FAQ](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/README.md#faq)
 - [Contributing](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/README.md#contributing)
 - [AGENTS.md](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/AGENTS.md): guidance for coding agents
 - [Full text for LLMs](https://github.com/nirholas/robinhood-toolkit/blob/HEAD/llms-full.txt): the README inlined

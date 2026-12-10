@@ -1,0 +1,16 @@
+# robinhood-toolkit
+
+> robinhood-toolkit is a monorepo for building on Robinhood Chain (an Arbitrum Orbit L2, chain ID 4663) and the Robinhood Crypto Trading API: a viem chain SDK, a read-only MCP server, an Ed25519-signed Crypto API client, runnable examples and 64 build prompts.
+
+## Docs
+
+- [Getting started](https://nirholas.github.io/robinhood-toolkit/getting-started.html): install and first run
+- [Examples](https://nirholas.github.io/robinhood-toolkit/examples.html): copy-paste snippets
+- [Robinhood Chain overview](https://nirholas.github.io/robinhood-toolkit/robinhood-chain-overview.html): sourced chain facts
+- [README](https://github.com/nirholas/robinhood-toolkit/blob/main/README.md): packages, network parameters, FAQ
+- [Full text for LLMs](https://github.com/nirholas/robinhood-toolkit/blob/main/llms-full.txt): the README inlined
+
+## Project
+
+- [Source](https://github.com/nirholas/robinhood-toolkit)
+- [Issues](https://github.com/nirholas/robinhood-toolkit/issues)

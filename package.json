@@ -1,7 +1,7 @@
 {
   "name": "robinhood-toolkit",
   "version": "0.1.0",
-  "description": "Build on Robinhood Chain and Robinhood Crypto. Tools, runnable examples, and 64 build prompts.",
+  "description": "A monorepo for building on Robinhood Chain and the Robinhood Crypto Trading API: viem chain SDK, read-only MCP server, signed Crypto API client, runnable examples and 64 build prompts.",
   "type": "module",
   "license": "UNLICENSED",
   "author": "nirholas (https://github.com/nirholas)",
@@ -30,7 +30,12 @@
     "ai-agent",
     "web3",
     "viem",
-    "ethereum"
+    "ethereum",
+    "mcp-server",
+    "usdg",
+    "ed25519",
+    "foundry",
+    "claude-code"
   ],
   "engines": {
     "node": "^22.20.0 || >=24.5.0"
