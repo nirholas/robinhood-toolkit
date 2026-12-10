@@ -14,7 +14,7 @@
     "viem": "^2.21.0"
   },
   "engines": {
-    "node": ">=20"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "author": "nirholas (https://github.com/nirholas)",
   "license": "UNLICENSED"

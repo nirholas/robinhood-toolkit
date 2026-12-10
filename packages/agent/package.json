@@ -7,7 +7,7 @@
   "author": "nirholas (https://github.com/nirholas)",
   "private": true,
   "engines": {
-    "node": ">=20"
+    "node": "^22.20.0 || >=24.5.0"
   },
   "scripts": {
     "test": "node --test",
