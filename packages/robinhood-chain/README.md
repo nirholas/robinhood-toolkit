@@ -272,7 +272,7 @@ At ~101 ms blocks the head advances ~10 blocks per second, so a 1000 ms poll obs
 
 For JSON-RPC subscriptions, pass a provider's WebSocket RPC URL explicitly to viem's `webSocket` transport. Neither chain definition supplies a default WebSocket RPC URL; calling `webSocket()` without a URL fails during client construction. The default HTTP RPC URLs are unchanged, and `watchHead` still forces polling.
 
-The [official connection guide](https://docs.robinhood.com/chain/connecting/#public-endpoints) lists `wss://feed.mainnet.chain.robinhood.com` and `wss://feed.testnet.chain.robinhood.com` as **Sequencer Feed** endpoints. They use the [Arbitrum broadcast-message protocol](https://docs.arbitrum.io/run-a-node/sequencer/read-sequencer-feed), not JSON-RPC `eth_subscribe`, and need a feed-specific consumer. Treat feed data as provisional until confirmed against a settled block.
+The [official connection guide](https://docs.robinhood.com/chain/connecting/#public-endpoints) lists `wss://feed.mainnet.chain.robinhood.com` and `wss://feed.testnet.chain.robinhood.com` as **Sequencer Feed** endpoints. They use the [Arbitrum broadcast-message protocol](https://docs.arbitrum.io/run-a-node/sequencer/read-sequencer-feed), not JSON-RPC `eth_subscribe`, and need a feed-specific consumer. Each chain definition carries its feed as `custom.sequencerFeed` (also exported as `SEQUENCER_FEED_URLS`), which is what `robinhood-risk`'s liveness monitor connects to. Treat feed data as provisional until confirmed against a settled block.
 
 ### Blockscout explorer
 

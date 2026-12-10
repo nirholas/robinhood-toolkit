@@ -27,6 +27,21 @@ export const ROBINHOOD_MAINNET_ID = 4663
 export const ROBINHOOD_TESTNET_ID = 46630
 
 /**
+ * Sequencer feed endpoints, listed as "Sequencer Feed" in the official
+ * connection guide (https://docs.robinhood.com/chain/connecting/#public-endpoints).
+ *
+ * These speak the Arbitrum broadcast-message protocol, not JSON-RPC, so they are
+ * deliberately NOT in rpcUrls.default.webSocket: viem's webSocket() transport
+ * would pick them up as a default and send eth_subscribe to a feed that does not
+ * understand it. Each chain carries its feed as custom.sequencerFeed instead, for
+ * feed-specific consumers such as robinhood-risk's liveness monitor.
+ */
+export const SEQUENCER_FEED_URLS = {
+  mainnet: 'wss://feed.mainnet.chain.robinhood.com',
+  testnet: 'wss://feed.testnet.chain.robinhood.com',
+}
+
+/**
  * Robinhood Chain mainnet. Arbitrum Orbit (Nitro), settles to Ethereum, blobs
  * for data availability. Public mainnet since 2026-07-01, permissionless deploys.
  *
@@ -54,6 +69,7 @@ export const robinhoodChain = /* @__PURE__ */ defineChain({
   contracts: {
     multicall3: { address: MULTICALL3_ADDRESS },
   },
+  custom: { sequencerFeed: SEQUENCER_FEED_URLS.mainnet },
 })
 
 /**
@@ -85,6 +101,7 @@ export const robinhoodTestnet = /* @__PURE__ */ defineChain({
   contracts: {
     multicall3: { address: MULTICALL3_ADDRESS },
   },
+  custom: { sequencerFeed: SEQUENCER_FEED_URLS.testnet },
   testnet: true,
 })
 

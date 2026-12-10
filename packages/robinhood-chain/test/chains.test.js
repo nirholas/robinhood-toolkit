@@ -14,6 +14,7 @@ import { createPublicClient, http, UrlRequiredError, webSocket } from 'viem'
 import {
   CHAINS,
   MULTICALL3_ADDRESS,
+  SEQUENCER_FEED_URLS,
   UnsupportedChainError,
   addChainParams,
   getChain,
@@ -44,6 +45,12 @@ for (const chain of CHAINS) {
       UrlRequiredError,
       'the sequencer feed must not be selected as a JSON-RPC WebSocket endpoint',
     )
+  })
+
+  test(`${chain.name} carries its sequencer feed as custom metadata, outside the RPC defaults`, () => {
+    const feed = chain.testnet ? SEQUENCER_FEED_URLS.testnet : SEQUENCER_FEED_URLS.mainnet
+    assert.equal(chain.custom.sequencerFeed, feed)
+    assert.ok(!JSON.stringify(chain.rpcUrls).includes(feed))
   })
 
   test(`${chain.name} still resolves the default HTTP RPC without a URL`, () => {

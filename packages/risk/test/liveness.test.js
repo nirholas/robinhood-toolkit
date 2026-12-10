@@ -23,6 +23,7 @@ import {
   monitorLiveness,
 } from '../src/liveness.js'
 import { livenessMessage } from '../src/liveness-ui.js'
+import { robinhoodChain, robinhoodTestnet } from 'robinhood-chain'
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
 
@@ -150,3 +151,29 @@ test('livenessMessage copy blocks and surfaces the exit on stall/unreachable', (
   assert.equal(unknown.canSubmit, false)
 })
 /* built by nirholas x.com/nichxbt */
+
+test('the feed cross-check connects to the chain sequencer feed, not a JSON-RPC WebSocket default', async () => {
+  const opened = []
+  const RealWebSocket = globalThis.WebSocket
+  globalThis.WebSocket = class {
+    constructor(url) {
+      opened.push(url)
+    }
+    addEventListener() {}
+    close() {}
+  }
+  try {
+    for (const [chain, feedUrl] of [
+      [robinhoodChain, 'wss://feed.mainnet.chain.robinhood.com'],
+      [robinhoodTestnet, 'wss://feed.testnet.chain.robinhood.com'],
+    ]) {
+      opened.length = 0
+      let n = 1n
+      const out = await collect({ getBlockNumber: async () => n++ }, { chain, feed: true }, 60)
+      assert.deepEqual(opened, [feedUrl])
+      assert.notEqual(out.at(-1).feedStatus, 'disabled')
+    }
+  } finally {
+    globalThis.WebSocket = RealWebSocket
+  }
+})

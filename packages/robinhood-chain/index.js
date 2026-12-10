@@ -23,6 +23,7 @@ export {
   MULTICALL3_ADDRESS,
   ROBINHOOD_MAINNET_ID,
   ROBINHOOD_TESTNET_ID,
+  SEQUENCER_FEED_URLS,
   addChainParams,
   chainsById,
   getChain,
