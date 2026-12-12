@@ -9,7 +9,7 @@
     "start": "node run.mjs"
   },
   "dependencies": {
-    "better-sqlite3": "^11.8.1",
+    "better-sqlite3": "^13.2.0",
     "robinhood-chain": "^0.1.0",
     "viem": "^2.21.0"
   },
