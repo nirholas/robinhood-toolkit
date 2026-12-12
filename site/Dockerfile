@@ -9,7 +9,7 @@
 # The runtime stage carries no node_modules: the site is static after the build,
 # and scripts/serve.mjs has zero dependencies.
 
-FROM node:22-slim AS build
+FROM node:26-slim AS build
 WORKDIR /app
 COPY package*.json ./
 RUN npm ci
@@ -17,7 +17,7 @@ COPY . .
 # SITE_BASE stays "/" here. Only GitHub Pages project sites need a path prefix.
 RUN npm run build
 
-FROM node:22-slim
+FROM node:26-slim
 WORKDIR /app
 ENV NODE_ENV=production
 # Do NOT set PORT here. Cloud Run injects PORT and rejects any image that sets
