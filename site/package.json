@@ -22,7 +22,7 @@
   "devDependencies": {
     "gray-matter": "^4.0.3",
     "markdown-it": "^14.3.3",
-    "markdown-it-anchor": "^9.2.1",
+    "markdown-it-anchor": "^10.1.0",
     "shiki": "^4.6.1",
     "vite": "^6.4.5",
     "wcag-contrast": "^3.0.0"
