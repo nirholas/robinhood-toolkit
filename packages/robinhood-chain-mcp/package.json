@@ -58,7 +58,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
-    "viem": "^2.55.4",
+    "viem": "^2.58.13",
     "zod": "^4.6.7"
   },
   "publishConfig": {
