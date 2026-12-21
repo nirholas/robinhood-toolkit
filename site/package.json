@@ -21,10 +21,10 @@
   },
   "devDependencies": {
     "gray-matter": "^4.0.3",
-    "markdown-it": "^15.0.3",
+    "markdown-it": "^15.1.0",
     "markdown-it-anchor": "^10.1.0",
     "shiki": "^4.6.1",
-    "vite": "^8.4.2",
+    "vite": "^8.4.4",
     "wcag-contrast": "^3.0.0"
   },
   "engines": {

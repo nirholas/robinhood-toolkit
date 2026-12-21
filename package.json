@@ -52,7 +52,7 @@
   "dependencies": {
     "@uniswap/sdk-core": "^7.22.0",
     "lightweight-charts": "^5.4.0",
-    "viem": "^2.55.4"
+    "viem": "^2.58.13"
   },
   "overrides": {
     "proxy-addr@>=1.1.0 <2.0.8": "^2.0.8"
