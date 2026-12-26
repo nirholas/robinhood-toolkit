@@ -11,7 +11,7 @@
   "dependencies": {
     "better-sqlite3": "^13.2.0",
     "robinhood-chain": "^0.1.0",
-    "viem": "^2.58.13"
+    "viem": "^2.58.15"
   },
   "engines": {
     "node": "^22.20.0 || >=24.5.0"

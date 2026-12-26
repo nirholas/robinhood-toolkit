@@ -50,9 +50,9 @@
     "test": "npm run check:headers && npm run test:packages"
   },
   "dependencies": {
-    "@uniswap/sdk-core": "^7.22.0",
+    "@uniswap/sdk-core": "^7.22.1",
     "lightweight-charts": "^5.4.0",
-    "viem": "^2.58.13"
+    "viem": "^2.58.15"
   },
   "overrides": {
     "proxy-addr@>=1.1.0 <2.0.8": "^2.0.8"

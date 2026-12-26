@@ -57,8 +57,8 @@
     "test:live": "ROBINHOOD_MCP_LIVE=1 node --test \"test/*.test.mjs\""
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.32.2",
-    "viem": "^2.58.13",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "viem": "^2.58.15",
     "zod": "^4.6.7"
   },
   "publishConfig": {

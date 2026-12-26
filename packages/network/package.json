@@ -20,8 +20,8 @@
   ],
   "sideEffects": false,
   "dependencies": {
-    "viem": "^2.58.13",
-    "ws": "^8.23.3"
+    "viem": "^2.58.15",
+    "ws": "^8.23.4"
   },
   "engines": {
     "node": "^22.20.0 || >=24.5.0"

@@ -31,7 +31,7 @@
     "monitor": "node ../../scripts/liveness.mjs"
   },
   "peerDependencies": {
-    "viem": "^2.58.13"
+    "viem": "^2.58.15"
   },
   "peerDependenciesMeta": {
     "ws": {
@@ -40,10 +40,10 @@
   },
   "dependencies": {
     "robinhood-chain": "^0.1.0",
-    "ws": "^8.23.3"
+    "ws": "^8.23.4"
   },
   "devDependencies": {
-    "viem": "^2.58.13"
+    "viem": "^2.58.15"
   },
   "keywords": [
     "robinhood",
